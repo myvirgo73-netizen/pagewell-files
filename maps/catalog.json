@@ -1,0 +1,150 @@
+{
+ "maps": [
+  {
+   "format": 1,
+   "id": "korea",
+   "name": "대한민국",
+   "en": "South Korea",
+   "ja": "韓国",
+   "zh": "韓國",
+   "emoji": "🇰🇷",
+   "country": "KR",
+   "regions": [],
+   "lon": 126.978,
+   "lat": 37.566,
+   "date": "2026-12-15",
+   "url": "https://github.com/myvirgo73-netizen/pagewell-files/releases/download/maps-2026-12/korea.pmtiles",
+   "size": 192843175,
+   "sha256": "ee94febb596c5ccd6add181ceb7809e386fa1e9ee88f0f8d9c4a63902700a530"
+  },
+  {
+   "format": 1,
+   "id": "japan",
+   "name": "일본",
+   "en": "Japan",
+   "ja": "日本",
+   "zh": "日本",
+   "emoji": "🇯🇵",
+   "country": "JP",
+   "regions": [],
+   "lon": 139.746,
+   "lat": 35.697,
+   "date": "2026-12-15",
+   "url": "https://github.com/myvirgo73-netizen/pagewell-files/releases/download/maps-2026-12/japan.pmtiles",
+   "size": 786726926,
+   "sha256": "4e511fb840158eae792492b46a62e5d15cdc3ae3c129de9a8a49d1262a198bda"
+  },
+  {
+   "format": 1,
+   "id": "taiwan",
+   "name": "대만",
+   "en": "Taiwan",
+   "ja": "台湾",
+   "zh": "臺灣",
+   "emoji": "🇹🇼",
+   "country": "TW",
+   "regions": [],
+   "lon": 121.517,
+   "lat": 25.047,
+   "date": "2026-12-15",
+   "url": "https://github.com/myvirgo73-netizen/pagewell-files/releases/download/maps-2026-12/taiwan.pmtiles",
+   "size": 62800694,
+   "sha256": "6400091662820bddb6d412dcdee222a65c76bb5d16821dbc614c793d12c41fbb"
+  },
+  {
+   "format": 1,
+   "id": "us-newyork",
+   "name": "미국 뉴욕",
+   "en": "USA: New York",
+   "ja": "アメリカ・ニューヨーク",
+   "zh": "美國紐約",
+   "emoji": "🇺🇸",
+   "country": "US",
+   "regions": [
+    "newyork"
+   ],
+   "lon": -73.987,
+   "lat": 40.754,
+   "date": "2026-12-15",
+   "url": "https://github.com/myvirgo73-netizen/pagewell-files/releases/download/maps-2026-12/us-newyork.pmtiles",
+   "size": 56921110,
+   "sha256": "d040dbe7a394ba12bb378fd8d899354191e97015311f4b8284ac1dc5ce19cb50"
+  },
+  {
+   "format": 1,
+   "id": "us-washington",
+   "name": "미국 워싱턴",
+   "en": "USA: Washington",
+   "ja": "アメリカ・ワシントン",
+   "zh": "美國華盛頓",
+   "emoji": "🇺🇸",
+   "country": "US",
+   "regions": [
+    "washington"
+   ],
+   "lon": -77.028,
+   "lat": 38.898,
+   "date": "2026-12-15",
+   "url": "https://github.com/myvirgo73-netizen/pagewell-files/releases/download/maps-2026-12/us-washington.pmtiles",
+   "size": 58613243,
+   "sha256": "0f0d845c3774c1e995b9f8a56d3392188304229c0e7725a39be6dfeb67b570b1"
+  },
+  {
+   "format": 1,
+   "id": "us-boston",
+   "name": "미국 보스턴",
+   "en": "USA: Boston",
+   "ja": "アメリカ・ボストン",
+   "zh": "美國波士頓",
+   "emoji": "🇺🇸",
+   "country": "US",
+   "regions": [
+    "boston"
+   ],
+   "lon": -71.06,
+   "lat": 42.356,
+   "date": "2026-12-15",
+   "url": "https://github.com/myvirgo73-netizen/pagewell-files/releases/download/maps-2026-12/us-boston.pmtiles",
+   "size": 42422779,
+   "sha256": "4d176ca9aac576220cf20c00738901c0ea1d37e68e449ec4e805f5882a599dbe"
+  },
+  {
+   "format": 1,
+   "id": "us-chicago",
+   "name": "미국 시카고",
+   "en": "USA: Chicago",
+   "ja": "アメリカ・シカゴ",
+   "zh": "美國芝加哥",
+   "emoji": "🇺🇸",
+   "country": "US",
+   "regions": [
+    "chicago"
+   ],
+   "lon": -87.63,
+   "lat": 41.881,
+   "date": "2026-12-15",
+   "url": "https://github.com/myvirgo73-netizen/pagewell-files/releases/download/maps-2026-12/us-chicago.pmtiles",
+   "size": 35818813,
+   "sha256": "ce629ccf2b0ffc894246f4e719ef37a4890be8d9d16a8df5b396883aa2c118de"
+  },
+  {
+   "format": 1,
+   "id": "us-sanfrancisco",
+   "name": "미국 샌프란시스코",
+   "en": "USA: San Francisco",
+   "ja": "アメリカ・サンフランシスコ",
+   "zh": "美國舊金山",
+   "emoji": "🇺🇸",
+   "country": "US",
+   "regions": [
+    "sanfrancisco"
+   ],
+   "lon": -122.401,
+   "lat": 37.789,
+   "date": "2026-12-15",
+   "url": "https://github.com/myvirgo73-netizen/pagewell-files/releases/download/maps-2026-12/us-sanfrancisco.pmtiles",
+   "size": 44852434,
+   "sha256": "66eb2359e6b2362dfaca6915f01567c526c7b6535b41a5a55a392b14f08877b8"
+  }
+ ]
+}
